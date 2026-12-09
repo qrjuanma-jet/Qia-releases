@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  6,
-    "versionName":  "1.5",
+    "versionCode":  7,
+    "versionName":  "1.6",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.5:\n• Refuerzo de suscripción BLE (reintento CCCD con Mutex) y diagnóstico CCCD/RX en pantalla."
+    "releaseNotes":  "Qia v1.6:\n• Disparo garantizado de captura remota al recibir PRG (captureSeq StateFlow)."
 }
