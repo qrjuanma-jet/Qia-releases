@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  7,
-    "versionName":  "1.6",
+    "versionCode":  8,
+    "versionName":  "1.7",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.6:\n• Disparo garantizado de captura remota al recibir PRG (captureSeq StateFlow)."
+    "releaseNotes":  "Qia v1.7:\n• Solucionado fallo de byte nulo (\\0) en notificación BLE CAPTURE desde el ESP32."
 }
