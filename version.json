@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  5,
-    "versionName":  "1.4",
+    "versionCode":  6,
+    "versionName":  "1.5",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.4:\n• Autodescubrimiento automático del mejor modelo Gemini Flash activo (soluciona HTTP 404 en gemini-2.5-flash)."
+    "releaseNotes":  "Qia v1.5:\n• Refuerzo de suscripción BLE (reintento CCCD con Mutex) y diagnóstico CCCD/RX en pantalla."
 }
