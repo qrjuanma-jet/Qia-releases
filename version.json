@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  9,
-    "versionName":  "1.8",
+    "versionCode":  10,
+    "versionName":  "1.9",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.8:\n• Gemini ahora incluye el desarrollo paso a paso completo de cada ejercicio (no solo el resultado final).\n• Re-sincronización de scroll automático antes de cada respuesta al OLED."
+    "releaseNotes":  "Qia v1.9:\n• Ampliado maxOutputTokens a 8192 para evitar que los tokens de razonamiento corten la respuesta tras el primer ejercicio.\n• Resuelve todos los ejercicios visibles con desarrollo paso a paso."
 }
