@@ -1,6 +1,6 @@
-{
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-  "releaseNotes": "Qia v1.0:\n• Escáner automático de folios por 4 esquinas (OpenCV) con respaldo completo.\n• Modo Examen remoto 100% controlado con el botón PRG del ESP32 TTGO LoRa32 V1.\n• IA gratuita con Google Gemini y contexto documental (PDF, DOCX, TXT, imágenes).\n• Reloj protector de pantalla a los 10s con día y fecha, y modo scroll automático en bucle."
+﻿{
+    "versionCode":  2,
+    "versionName":  "1.1",
+    "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
+    "releaseNotes":  "Qia v1.1:\n• Modo Examen directo sin necesidad de crear contexto previo.\n• Scroll automático en bucle activado por defecto (6s por avance).\n• Captura remota manteniendo PRG 3 segundos."
 }
