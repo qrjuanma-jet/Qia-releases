@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  8,
-    "versionName":  "1.7",
+    "versionCode":  9,
+    "versionName":  "1.8",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.7:\n• Solucionado fallo de byte nulo (\\0) en notificación BLE CAPTURE desde el ESP32."
+    "releaseNotes":  "Qia v1.8:\n• Gemini ahora incluye el desarrollo paso a paso completo de cada ejercicio (no solo el resultado final).\n• Re-sincronización de scroll automático antes de cada respuesta al OLED."
 }
