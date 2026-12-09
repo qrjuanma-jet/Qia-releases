@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  11,
-    "versionName":  "1.10",
+    "versionCode":  12,
+    "versionName":  "1.11",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.10:\n• Bucle de scroll automático más lento para copiar a mano cómodamente (12s por defecto; opciones de 8s, 12s, 16s, 20s y 25s en Ajustes)."
+    "releaseNotes":  "Qia v1.11:\n• Nuevo interruptor en Ajustes: \u0027Pantalla oscura en Modo Examen\u0027 para alternar entre pantalla negra discreta (1% brillo) y vista de pruebas con cámara."
 }
