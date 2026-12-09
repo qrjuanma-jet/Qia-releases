@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  2,
-    "versionName":  "1.1",
+    "versionCode":  3,
+    "versionName":  "1.2",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.1:\n• Modo Examen directo sin necesidad de crear contexto previo.\n• Scroll automático en bucle activado por defecto (6s por avance).\n• Captura remota manteniendo PRG 3 segundos."
+    "releaseNotes":  "Qia v1.2:\n• Corrección crítica de suscripción BLE (onDescriptorWrite) para recibir siempre la orden PRG.\n• Indicador muy tenue en pantalla negra para saber el estado de captura/IA."
 }
