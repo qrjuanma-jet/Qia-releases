@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  16,
-    "versionName":  "1.15",
+    "versionCode":  17,
+    "versionName":  "1.16",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.15:\n• Botones CAPTURAR (uno por folio) y ENVIAR (envía automáticamente la Captura 1 al ESP32)."
+    "releaseNotes":  "Qia v1.16:\n• Pantalla principal simplificada con instrucciones claras y botón MODO EXAMEN abajo.\n• Pantalla de captura minimalista: solo CAPTURAR y ENVIAR; al pulsar ENVIAR vuelve atrás y procesa/envía en segundo plano."
 }
