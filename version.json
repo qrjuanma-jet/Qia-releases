@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  12,
-    "versionName":  "1.11",
+    "versionCode":  13,
+    "versionName":  "1.12",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.11:\n• Nuevo interruptor en Ajustes: \u0027Pantalla oscura en Modo Examen\u0027 para alternar entre pantalla negra discreta (1% brillo) y vista de pruebas con cámara."
+    "releaseNotes":  "Qia v1.12:\n• Nuevo modo \u0027Auto-captura al destapar cámara\u0027: tapa el objetivo para armar, destapa sobre texto y captura solo sin pulsar PRG.\n• Reloj ESP32 solo en Modo Pánico (2x PRG) o desconexión BLE, y scroll automático a 12s por defecto."
 }
