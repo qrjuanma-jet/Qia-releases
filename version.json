@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  13,
-    "versionName":  "1.12",
+    "versionCode":  14,
+    "versionName":  "1.13",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.12:\n• Nuevo modo \u0027Auto-captura al destapar cámara\u0027: tapa el objetivo para armar, destapa sobre texto y captura solo sin pulsar PRG.\n• Reloj ESP32 solo en Modo Pánico (2x PRG) o desconexión BLE, y scroll automático a 12s por defecto."
+    "releaseNotes":  "Qia v1.13:\n• Nuevo modo multi-folio: captura 1 o varios folios seguidos en el móvil; analiza el 1º y lo envía al ESP32 en scroll 12s, y al recibir PRG rota en bucle (Captura 1 -\u003e 2 -\u003e 3 -\u003e 1)."
 }
