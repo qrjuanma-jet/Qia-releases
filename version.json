@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  15,
-    "versionName":  "1.14",
+    "versionCode":  16,
+    "versionName":  "1.15",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.14:\n• Ajustes simplificados: botón directo a obtener API Key, auto-pegado desde portapapeles y botón para mostrar/ocultar.\n• Scroll fijo automático de 4 en 4 líneas cada 12 segundos y modelo Gemini automático."
+    "releaseNotes":  "Qia v1.15:\n• Botones CAPTURAR (uno por folio) y ENVIAR (envía automáticamente la Captura 1 al ESP32)."
 }
