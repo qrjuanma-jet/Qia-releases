@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  14,
-    "versionName":  "1.13",
+    "versionCode":  15,
+    "versionName":  "1.14",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.13:\n• Nuevo modo multi-folio: captura 1 o varios folios seguidos en el móvil; analiza el 1º y lo envía al ESP32 en scroll 12s, y al recibir PRG rota en bucle (Captura 1 -\u003e 2 -\u003e 3 -\u003e 1)."
+    "releaseNotes":  "Qia v1.14:\n• Ajustes simplificados: botón directo a obtener API Key, auto-pegado desde portapapeles y botón para mostrar/ocultar.\n• Scroll fijo automático de 4 en 4 líneas cada 12 segundos y modelo Gemini automático."
 }
