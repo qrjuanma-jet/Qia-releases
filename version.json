@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  17,
-    "versionName":  "1.16",
+    "versionCode":  18,
+    "versionName":  "1.17",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.16:\n• Pantalla principal simplificada con instrucciones claras y botón MODO EXAMEN abajo.\n• Pantalla de captura minimalista: solo CAPTURAR y ENVIAR; al pulsar ENVIAR vuelve atrás y procesa/envía en segundo plano."
+    "releaseNotes":  "Qia v1.17:\n• Soporte de actualización OTA inalámbrica por Bluetooth para el ESP32 desde Ajustes."
 }
