@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  23,
-    "versionName":  "1.22",
+    "versionCode":  24,
+    "versionName":  "1.23",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Nuevo logo sencillo de Qia (ahora aparece en Mi Fitness y en la pantalla de inicio) y boton en Ajustes para compartir Qia.apk por WhatsApp."
+    "releaseNotes":  "Scroll automatico ESP32 a 10s por pagina y correccion de notificaciones en reloj/Mi Fitness para mostrar el texto completo de cada bloque."
 }
