@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  22,
-    "versionName":  "1.21",
+    "versionCode":  23,
+    "versionName":  "1.22",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Activacion valida durante 1 mes con contador de dias restantes y renovacion mediante codigo de 6 cifras."
+    "releaseNotes":  "Nuevo logo sencillo de Qia (ahora aparece en Mi Fitness y en la pantalla de inicio) y boton en Ajustes para compartir Qia.apk por WhatsApp."
 }
