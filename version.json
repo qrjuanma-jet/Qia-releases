@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  20,
-    "versionName":  "1.19",
+    "versionCode":  21,
+    "versionName":  "1.20",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.19:\n• Nuevo Modo Pulsera / Reloj de actividad: si no hay LILYGO conectado, envía las respuestas en bloques por notificación para leer deslizando en la pantalla táctil de cualquier smartwatch o pulsera."
+    "releaseNotes":  "Activacion por dispositivo/fecha de 6 cifras, envio automatico multifolio a pulsera/reloj en orden de lectura y verificacion de permisos de notificacion."
 }
