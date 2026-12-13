@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  18,
-    "versionName":  "1.17",
+    "versionCode":  19,
+    "versionName":  "1.18",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Qia v1.17:\n• Soporte de actualización OTA inalámbrica por Bluetooth para el ESP32 desde Ajustes."
+    "releaseNotes":  "Qia v1.18:\n• Pantalla de Ajustes más limpia: eliminada la sección de Pantalla OLED y texto de prueba."
 }
