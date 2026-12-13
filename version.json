@@ -1,6 +1,6 @@
 ﻿{
-    "versionCode":  21,
-    "versionName":  "1.20",
+    "versionCode":  22,
+    "versionName":  "1.21",
     "apkUrl":  "https://raw.githubusercontent.com/qrjuanma-jet/Qia-releases/main/Qia.apk",
-    "releaseNotes":  "Activacion por dispositivo/fecha de 6 cifras, envio automatico multifolio a pulsera/reloj en orden de lectura y verificacion de permisos de notificacion."
+    "releaseNotes":  "Activacion valida durante 1 mes con contador de dias restantes y renovacion mediante codigo de 6 cifras."
 }
